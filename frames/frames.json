@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bingkai_1_potret",
+    "src": "3",
+    "file": "frames/bingkai_1_potret.png",
+    "width": 1133,
+    "height": 1388,
+    "orientation": "potret",
+    "window": {
+      "x": 55,
+      "y": 90,
+      "w": 1018,
+      "h": 1225
+    },
+    "seed": [
+      566,
+      694
+    ],
+    "window_px": 1033349,
+    "colour": "biru"
+  },
+  {
+    "id": "bingkai_2_landskap",
+    "src": "4",
+    "file": "frames/bingkai_2_landskap.png",
+    "width": 1536,
+    "height": 1024,
+    "orientation": "landskap",
+    "window": {
+      "x": 129,
+      "y": 209,
+      "w": 1276,
+      "h": 685
+    },
+    "seed": [
+      768,
+      512
+    ],
+    "window_px": 779962,
+    "colour": "biru"
+  },
+  {
+    "id": "bingkai_3_potret",
+    "src": "5",
+    "file": "frames/bingkai_3_potret.png",
+    "width": 1199,
+    "height": 1312,
+    "orientation": "potret",
+    "window": {
+      "x": 110,
+      "y": 185,
+      "w": 978,
+      "h": 949
+    },
+    "seed": [
+      599,
+      656
+    ],
+    "window_px": 843823,
+    "colour": "biru"
+  },
+  {
+    "id": "bingkai_4_landskap",
+    "src": "6",
+    "file": "frames/bingkai_4_landskap.png",
+    "width": 1536,
+    "height": 1024,
+    "orientation": "landskap",
+    "window": {
+      "x": 80,
+      "y": 195,
+      "w": 1373,
+      "h": 776
+    },
+    "seed": [
+      768,
+      512
+    ],
+    "window_px": 860335,
+    "colour": "biru"
+  },
+  {
+    "id": "bingkai_5_potret",
+    "src": "7",
+    "file": "frames/bingkai_5_potret.png",
+    "width": 1133,
+    "height": 1388,
+    "orientation": "potret",
+    "window": {
+      "x": 85,
+      "y": 133,
+      "w": 953,
+      "h": 1178
+    },
+    "seed": [
+      566,
+      694
+    ],
+    "window_px": 937869,
+    "colour": "biru"
+  },
+  {
+    "id": "bingkai_6_landskap",
+    "src": "8",
+    "file": "frames/bingkai_6_landskap.png",
+    "width": 1536,
+    "height": 1024,
+    "orientation": "landskap",
+    "window": {
+      "x": 98,
+      "y": 122,
+      "w": 1340,
+      "h": 735
+    },
+    "seed": [
+      768,
+      512
+    ],
+    "window_px": 795978,
+    "colour": "biru"
+  },
+  {
+    "id": "bingkai_7_potret",
+    "src": "9",
+    "file": "frames/bingkai_7_potret.png",
+    "width": 1199,
+    "height": 1312,
+    "orientation": "potret",
+    "window": {
+      "x": 88,
+      "y": 128,
+      "w": 1023,
+      "h": 1088
+    },
+    "seed": [
+      599,
+      656
+    ],
+    "window_px": 969284,
+    "colour": "biru"
+  },
+  {
+    "id": "bingkai_8_landskap",
+    "src": "10",
+    "file": "frames/bingkai_8_landskap.png",
+    "width": 1536,
+    "height": 1024,
+    "orientation": "landskap",
+    "window": {
+      "x": 86,
+      "y": 204,
+      "w": 1392,
+      "h": 773
+    },
+    "seed": [
+      768,
+      512
+    ],
+    "window_px": 788630,
+    "colour": "biru"
+  }
+]

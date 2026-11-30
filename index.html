@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Majlis Apresiasi dan Graduasi SK Tepoi 2026</title>
+  <meta name="theme-color" content="#0a2472">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Photobooth SK Tepoi">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="biru">
+<div class="app">
+  <header class="topbar">
+    <img src="icons/logo.png" alt="Logo SK Tepoi">
+    <span>Majlis Apresiasi dan Graduasi SK Tepoi 2026</span>
+  </header>
+
+  <!-- 1. HOME -->
+  <section id="scrHome" class="screen active">
+    <h2>Pilih warna</h2>
+    <div class="row">
+      <button class="choice" data-colour="emas" hidden>Emas</button>
+      <button class="choice" data-colour="biru">Biru</button>
+    </div>
+
+    <h2>Pilih bingkai</h2>
+    <div class="row">
+      <button class="choice" data-orient="potret">Potret</button>
+      <button class="choice" data-orient="landskap">Landskap</button>
+    </div>
+
+    <div id="frameGrid" class="grid"></div>
+    <p id="frameMsg" class="note"></p>
+
+    <button id="btnInstall" class="btn" hidden>Install app</button>
+    <div id="iosTip" class="tip" hidden>
+      <b>Di iPhone:</b> tekan butang <b>Kongsi</b> (kotak dengan anak panah ke atas) di bawah Safari, kemudian pilih <b>Tambah ke Skrin Utama</b>.
+    </div>
+  </section>
+
+  <!-- 2. CAMERA -->
+  <section id="scrCamera" class="screen">
+    <div class="camhead">
+      <button id="btnBack" class="btn ghost small">← Kembali</button>
+      <span id="camTitle" class="note"></span>
+    </div>
+    <div class="stage">
+      <canvas id="cv"></canvas>
+      <div id="countdown" class="countdown" hidden></div>
+      <div id="flash" class="flash"></div>
+    </div>
+    <video id="vid" playsinline muted hidden></video>
+
+    <div class="zoomRow">
+      <span>Kecil</span>
+      <input id="zoom" type="range" min="0" max="2" step="0.01" value="1" aria-label="Zum">
+      <span>Besar</span>
+    </div>
+
+    <div class="controls">
+      <button id="btnSnap" class="btn shutter">Ambil Gambar</button>
+      <button id="btnSwitch" class="btn ghost">Tukar Kamera</button>
+      <button id="btnGallery" class="btn ghost">Galeri</button>
+      <button id="btnUseCam" class="btn ghost" hidden>Guna Kamera</button>
+    </div>
+    <input id="fileGallery" type="file" accept="image/*" hidden>
+    <p id="camMsg" class="note"></p>
+  </section>
+
+  <!-- 3. RESULT -->
+  <section id="scrResult" class="screen">
+    <div class="stage">
+      <canvas id="resCv"></canvas>
+    </div>
+    <div id="saveStatus" class="status"></div>
+
+    <div class="controls">
+      <button id="btnIosSave" class="btn" hidden>Simpan ke Foto</button>
+      <button id="btnDownload" class="btn" hidden>Muat Turun</button>
+      <button id="btnRetake" class="btn ghost">Ambil Semula</button>
+    </div>
+    <div id="iosSaveTip" class="tip" hidden>
+      <b>Tip:</b> selepas tekan <b>Simpan ke Foto</b>, pilih <b>Simpan Imej</b> (Save Image) dalam menu Kongsi. Foto akan masuk ke aplikasi Foto.
+    </div>
+  </section>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
